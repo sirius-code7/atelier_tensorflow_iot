@@ -11,6 +11,6 @@ atelier_tensorflow_iot/
 ├── notebooks/
 ```
 
-Le projet est organisé en plusieurs dossiers afin de séparer les données, le notebook de travail et le models exportés.
+Le projet est organisé en plusieurs dossiers afin de séparer les données, le notebook de travail et le models exporté
 
 Cette organisation facilite le développement, la maintenance et la réutilisation du projet.
